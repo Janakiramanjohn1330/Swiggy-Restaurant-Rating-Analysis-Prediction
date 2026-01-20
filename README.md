@@ -22,7 +22,11 @@ This project analyzes Swiggy restaurant data to understand the factors influenci
 
 * Pandas, NumPy
 
-* Scikit-learn
+* EDA
+
+* Data visualization
+
+* Machine Learning
 
 * Streamlit
 
