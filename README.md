@@ -1,9 +1,10 @@
-##🍽️ Swiggy Restaurant Rating Analysis & Prediction##
-##📌 Project Overview##
+## 🍽️ Swiggy Restaurant Rating Analysis & Prediction ##
+
+**📌 Project Overview**
 
 This project analyzes Swiggy restaurant data to understand the factors influencing restaurant ratings and to build a similarity-based system for evaluating and recommending restaurants. It covers the complete data science workflow from exploratory analysis to deployment using an interactive web application.
 
-##🔄 Project Workflow##
+**🔄 Project Workflow**
 
 * Data cleaning and exploratory data analysis (EDA)
 
@@ -15,7 +16,7 @@ This project analyzes Swiggy restaurant data to understand the factors influenci
 
 * Deployment using Streamlit for user interaction
 
-##🛠️ Tools & Technologies##
+**🛠️ Tools & Technologies**
 
 * Python
 
@@ -25,7 +26,7 @@ This project analyzes Swiggy restaurant data to understand the factors influenci
 
 * Streamlit
 
-##🎯 Key Outcome##
+**🎯 Key Outcome**
 
 * Identified key factors affecting restaurant ratings
 
